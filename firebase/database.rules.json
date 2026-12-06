@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "anniversary": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
